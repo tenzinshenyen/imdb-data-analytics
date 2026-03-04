@@ -1,0 +1,547 @@
+{
+  "query": "Query 5",
+  "execution_time_seconds": 66.7418,
+  "documents_returned": 90,
+  "results": [
+    {
+      "_id": 92,
+      "name": "John Cleese",
+      "birthYear": 1939,
+      "deathYear": null
+    },
+    {
+      "_id": 323,
+      "name": "Michael Caine",
+      "birthYear": 1933,
+      "deathYear": null
+    },
+    {
+      "_id": 375,
+      "name": "Robert Downey Jr.",
+      "birthYear": 1965,
+      "deathYear": null
+    },
+    {
+      "_id": 391,
+      "name": "Rupert Everett",
+      "birthYear": 1959,
+      "deathYear": null
+    },
+    {
+      "_id": 547,
+      "name": "Alfred Molina",
+      "birthYear": 1953,
+      "deathYear": null
+    },
+    {
+      "_id": 596,
+      "name": "Jonathan Pryce",
+      "birthYear": 1947,
+      "deathYear": null
+    },
+    {
+      "_id": 667,
+      "name": "David Thewlis",
+      "birthYear": 1963,
+      "deathYear": null
+    },
+    {
+      "_id": 1242,
+      "name": "Matt Frewer",
+      "birthYear": 1958,
+      "deathYear": null
+    },
+    {
+      "_id": 1290,
+      "name": "Richard E. Grant",
+      "birthYear": 1957,
+      "deathYear": null
+    },
+    {
+      "_id": 1449,
+      "name": "Frank Langella",
+      "birthYear": 1938,
+      "deathYear": null
+    },
+    {
+      "_id": 1538,
+      "name": "Jonny Lee Miller",
+      "birthYear": 1972,
+      "deathYear": null
+    },
+    {
+      "_id": 1868,
+      "name": "Michael York",
+      "birthYear": 1942,
+      "deathYear": null
+    },
+    {
+      "_id": 1891,
+      "name": "Anthony Higgins",
+      "birthYear": 1947,
+      "deathYear": null
+    },
+    {
+      "_id": 1971,
+      "name": "Ewen Bremner",
+      "birthYear": 1972,
+      "deathYear": null
+    },
+    {
+      "_id": 2071,
+      "name": "Will Ferrell",
+      "birthYear": 1967,
+      "deathYear": null
+    },
+    {
+      "_id": 3944,
+      "name": "Ian James Corlett",
+      "birthYear": 1962,
+      "deathYear": null
+    },
+    {
+      "_id": 5212,
+      "name": "Ian McKellen",
+      "birthYear": 1939,
+      "deathYear": null
+    },
+    {
+      "_id": 21835,
+      "name": "Joaquim de Almeida",
+      "birthYear": 1957,
+      "deathYear": null
+    },
+    {
+      "_id": 48982,
+      "name": "Tom Baker",
+      "birthYear": 1934,
+      "deathYear": null
+    },
+    {
+      "_id": 65572,
+      "name": "Rolf Becker",
+      "birthYear": 1935,
+      "deathYear": null
+    },
+    {
+      "_id": 71818,
+      "name": "Jeff Bennett",
+      "birthYear": 1962,
+      "deathYear": null
+    },
+    {
+      "_id": 118011,
+      "name": "Ian Buchanan",
+      "birthYear": 1957,
+      "deathYear": null
+    },
+    {
+      "_id": 121391,
+      "name": "Theodor Burghardt",
+      "birthYear": 1869,
+      "deathYear": null
+    },
+    {
+      "_id": 134922,
+      "name": "Peter Capaldi",
+      "birthYear": 1958,
+      "deathYear": null
+    },
+    {
+      "_id": 147147,
+      "name": "Henry Cavill",
+      "birthYear": 1983,
+      "deathYear": null
+    },
+    {
+      "_id": 166256,
+      "name": "Ron Clements",
+      "birthYear": 1953,
+      "deathYear": null
+    },
+    {
+      "_id": 167403,
+      "name": "Jeremy Clyde",
+      "birthYear": 1941,
+      "deathYear": null
+    },
+    {
+      "_id": 195439,
+      "name": "James D'Arcy",
+      "birthYear": 1975,
+      "deathYear": null
+    },
+    {
+      "_id": 227827,
+      "name": "Reece Dinsdale",
+      "birthYear": 1959,
+      "deathYear": null
+    },
+    {
+      "_id": 229943,
+      "name": "Vernon Dobtcheff",
+      "birthYear": 1934,
+      "deathYear": null
+    },
+    {
+      "_id": 289710,
+      "name": "Pat Fraley",
+      "birthYear": 1949,
+      "deathYear": null
+    },
+    {
+      "_id": 292140,
+      "name": "Hugh Fraser",
+      "birthYear": 1945,
+      "deathYear": null
+    },
+    {
+      "_id": 292538,
+      "name": "Rupert Frazer",
+      "birthYear": 1947,
+      "deathYear": null
+    },
+    {
+      "_id": 304252,
+      "name": "Herv\u00c3\u00a9 Ganem",
+      "birthYear": 1959,
+      "deathYear": null
+    },
+    {
+      "_id": 337020,
+      "name": "Jason Gray-Stanford",
+      "birthYear": 1970,
+      "deathYear": null
+    },
+    {
+      "_id": 358460,
+      "name": "Daran Norris",
+      "birthYear": 1964,
+      "deathYear": null
+    },
+    {
+      "_id": 377844,
+      "name": "Guy Henry",
+      "birthYear": 1960,
+      "deathYear": null
+    },
+    {
+      "_id": 390903,
+      "name": "Tom Hollander",
+      "birthYear": 1967,
+      "deathYear": null
+    },
+    {
+      "_id": 443321,
+      "name": "Ivan Kaye",
+      "birthYear": 1961,
+      "deathYear": null
+    },
+    {
+      "_id": 465160,
+      "name": "Katsuyuki Konishi",
+      "birthYear": 1973,
+      "deathYear": null
+    },
+    {
+      "_id": 482851,
+      "name": "Phil LaMarr",
+      "birthYear": 1967,
+      "deathYear": null
+    },
+    {
+      "_id": 494080,
+      "name": "Jonathan Le Billon",
+      "birthYear": 1980,
+      "deathYear": null
+    },
+    {
+      "_id": 515106,
+      "name": "Vasiliy Livanov",
+      "birthYear": 1935,
+      "deathYear": null
+    },
+    {
+      "_id": 532235,
+      "name": "Seth MacFarlane",
+      "birthYear": 1973,
+      "deathYear": null
+    },
+    {
+      "_id": 533914,
+      "name": "Lewis Macleod",
+      "birthYear": 1970,
+      "deathYear": null
+    },
+    {
+      "_id": 570570,
+      "name": "Tim McInnerny",
+      "birthYear": 1956,
+      "deathYear": null
+    },
+    {
+      "_id": 586528,
+      "name": "Shin'ichir\u00c3\u00b4 Miki",
+      "birthYear": 1968,
+      "deathYear": null
+    },
+    {
+      "_id": 626719,
+      "name": "John Nettles",
+      "birthYear": 1943,
+      "deathYear": null
+    },
+    {
+      "_id": 672190,
+      "name": "Michael Pennington",
+      "birthYear": 1943,
+      "deathYear": null
+    },
+    {
+      "_id": 695860,
+      "name": "Viktor Preiss",
+      "birthYear": 1947,
+      "deathYear": null
+    },
+    {
+      "_id": 746583,
+      "name": "Nicholas Rowe",
+      "birthYear": 1966,
+      "deathYear": null
+    },
+    {
+      "_id": 746896,
+      "name": "Richard Roxburgh",
+      "birthYear": 1962,
+      "deathYear": null
+    },
+    {
+      "_id": 790474,
+      "name": "Alan Shearman",
+      "birthYear": 1947,
+      "deathYear": null
+    },
+    {
+      "_id": 793554,
+      "name": "Bin Shimada",
+      "birthYear": 1954,
+      "deathYear": null
+    },
+    {
+      "_id": 814039,
+      "name": "Uwe Sommerlad",
+      "birthYear": 1963,
+      "deathYear": null
+    },
+    {
+      "_id": 834259,
+      "name": "Juris Strenga",
+      "birthYear": 1937,
+      "deathYear": null
+    },
+    {
+      "_id": 925685,
+      "name": "Geoffrey Whitehead",
+      "birthYear": 1939,
+      "deathYear": null
+    },
+    {
+      "_id": 927240,
+      "name": "Robert Wieckiewicz",
+      "birthYear": 1967,
+      "deathYear": null
+    },
+    {
+      "_id": 932302,
+      "name": "Dave Willis",
+      "birthYear": 1970,
+      "deathYear": null
+    },
+    {
+      "_id": 932637,
+      "name": "David Wills",
+      "birthYear": 1970,
+      "deathYear": null
+    },
+    {
+      "_id": 945290,
+      "name": "K\u00c3\u00b4ichi Yamadera",
+      "birthYear": 1961,
+      "deathYear": null
+    },
+    {
+      "_id": 1056659,
+      "name": "John Oliver",
+      "birthYear": 1977,
+      "deathYear": null
+    },
+    {
+      "_id": 1059197,
+      "name": "Radu Pietreanu",
+      "birthYear": 1964,
+      "deathYear": null
+    },
+    {
+      "_id": 1212722,
+      "name": "Benedict Cumberbatch",
+      "birthYear": 1976,
+      "deathYear": null
+    },
+    {
+      "_id": 1214581,
+      "name": "Igor Petrenko",
+      "birthYear": 1977,
+      "deathYear": null
+    },
+    {
+      "_id": 1230837,
+      "name": "Ian Sinclair",
+      "birthYear": 1984,
+      "deathYear": null
+    },
+    {
+      "_id": 1370480,
+      "name": "Dan De Luca",
+      "birthYear": 1970,
+      "deathYear": null
+    },
+    {
+      "_id": 1546196,
+      "name": "Matt Berry",
+      "birthYear": 1974,
+      "deathYear": null
+    },
+    {
+      "_id": 1640779,
+      "name": "Harry Lister Smith",
+      "birthYear": 1988,
+      "deathYear": null
+    },
+    {
+      "_id": 1694008,
+      "name": "Shinji Kawada",
+      "birthYear": 1971,
+      "deathYear": null
+    },
+    {
+      "_id": 1946407,
+      "name": "Kay Kay Menon",
+      "birthYear": 1966,
+      "deathYear": null
+    },
+    {
+      "_id": 1949015,
+      "name": "John Benjamin Faust",
+      "birthYear": 1973,
+      "deathYear": null
+    },
+    {
+      "_id": 2048013,
+      "name": "David Ian Davies",
+      "birthYear": 1934,
+      "deathYear": null
+    },
+    {
+      "_id": 2322250,
+      "name": "Makoto Furukawa",
+      "birthYear": 1989,
+      "deathYear": null
+    },
+    {
+      "_id": 2494965,
+      "name": "Tariq Leslie",
+      "birthYear": 1970,
+      "deathYear": null
+    },
+    {
+      "_id": 2641166,
+      "name": "Gianfranco Miranda",
+      "birthYear": 1976,
+      "deathYear": null
+    },
+    {
+      "_id": 2842005,
+      "name": "Hero Fiennes Tiffin",
+      "birthYear": 1997,
+      "deathYear": null
+    },
+    {
+      "_id": 3662789,
+      "name": "Ben Syder",
+      "birthYear": 1981,
+      "deathYear": null
+    },
+    {
+      "_id": 4005242,
+      "name": "Kamil Kula",
+      "birthYear": 1989,
+      "deathYear": null
+    },
+    {
+      "_id": 4017028,
+      "name": "Max Uthoff",
+      "birthYear": 1967,
+      "deathYear": null
+    },
+    {
+      "_id": 4362505,
+      "name": "Andrew Gower",
+      "birthYear": 1989,
+      "deathYear": null
+    },
+    {
+      "_id": 4593934,
+      "name": "Ross K. Foad",
+      "birthYear": 1988,
+      "deathYear": null
+    },
+    {
+      "_id": 4708977,
+      "name": "Hayato Kakizawa",
+      "birthYear": 1987,
+      "deathYear": null
+    },
+    {
+      "_id": 5493450,
+      "name": "Cliff Chapman",
+      "birthYear": 1981,
+      "deathYear": null
+    },
+    {
+      "_id": 6658458,
+      "name": "Oli Higginson",
+      "birthYear": 1994,
+      "deathYear": null
+    },
+    {
+      "_id": 7204338,
+      "name": "Josef Schovanec",
+      "birthYear": 1981,
+      "deathYear": null
+    },
+    {
+      "_id": 9700452,
+      "name": "Kamil Pruban",
+      "birthYear": 1989,
+      "deathYear": null
+    },
+    {
+      "_id": 10502356,
+      "name": "Jack Chambers",
+      "birthYear": 1997,
+      "deathYear": null
+    },
+    {
+      "_id": 15059545,
+      "name": "Nathan Bres",
+      "birthYear": 2000,
+      "deathYear": null
+    },
+    {
+      "_id": 17440088,
+      "name": "Dave Baumberger",
+      "birthYear": 1955,
+      "deathYear": null
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+antecedents,consequents,support,confidence,lift
+frozenset({'Producer: Jason Young'}),frozenset({'Genre: Documentary'}),0.010399908067111009,1.0,5.43875
+frozenset({'Producer: Jordan Hill'}),frozenset({'Genre: Documentary'}),0.025856125028729027,0.9868421052631579,5.367187499999999
+frozenset({'Producer: Jorge Luis Villacorta Santamato'}),frozenset({'Genre: Comedy'}),0.0051712250057458055,0.9782608695652174,4.232078591576695
+frozenset({'Producer: Justin Beahm'}),frozenset({'Genre: Documentary'}),0.007814295564238107,0.9714285714285714,5.283357142857143
+frozenset({'Producer: Uchenna Mbunabo'}),frozenset({'Genre: Drama'}),0.008159043897954493,0.7135678391959799,1.7437425826125854

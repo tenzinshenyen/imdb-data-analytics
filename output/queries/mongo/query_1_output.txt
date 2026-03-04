@@ -1,0 +1,10 @@
+{
+  "query": "Query 1",
+  "execution_time_seconds": 64.5146,
+  "documents_returned": 1,
+  "results": [
+    {
+      "invalid_actor_entries": 6684025
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "query": "Query 6",
+  "execution_time_seconds": 95.0805,
+  "documents_returned": 6,
+  "results": [
+    {
+      "startYear": 1986,
+      "primaryTitle": "Aliens",
+      "title_id": 90605,
+      "characters": [
+        "[\"Ripley\"]"
+      ],
+      "actor_name": "Sigourney Weaver",
+      "director_name": "James Cameron"
+    },
+    {
+      "startYear": 2009,
+      "primaryTitle": "Avatar",
+      "title_id": 499549,
+      "characters": [
+        "[\"Dr. Grace Augustine\"]"
+      ],
+      "actor_name": "Sigourney Weaver",
+      "director_name": "James Cameron"
+    },
+    {
+      "startYear": 2022,
+      "primaryTitle": "Avatar: The Way of Water",
+      "title_id": 1630029,
+      "characters": [
+        "[\"Kiri\"]"
+      ],
+      "actor_name": "Sigourney Weaver",
+      "director_name": "James Cameron"
+    },
+    {
+      "startYear": 2025,
+      "primaryTitle": "Avatar: Fire and Ash",
+      "title_id": 1757678,
+      "characters": [
+        "[\"Dr. Grace Augustine\"]"
+      ],
+      "actor_name": "Sigourney Weaver",
+      "director_name": "James Cameron"
+    },
+    {
+      "startYear": 2029,
+      "primaryTitle": "Avatar 4",
+      "title_id": 3095356,
+      "characters": [
+        "[\"Dr. Grace Augustine\"]"
+      ],
+      "actor_name": "Sigourney Weaver",
+      "director_name": "James Cameron"
+    },
+    {
+      "startYear": 2031,
+      "primaryTitle": "Avatar 5",
+      "title_id": 5637536,
+      "characters": [
+        "[\"Grace Augustine\"]"
+      ],
+      "actor_name": "Sigourney Weaver",
+      "director_name": "James Cameron"
+    }
+  ]
+}

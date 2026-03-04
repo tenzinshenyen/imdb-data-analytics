@@ -1,0 +1,11 @@
+antecedents,consequents,support,confidence,lift
+frozenset({'Director: Kevin Lucero Less'}),frozenset({'Actor: Kevin Lucero Less'}),0.004939380332285586,1.0,202.45454545454544
+frozenset({'Director: Jorge Luis Villacorta Santamato'}),frozenset({'Actor: Jorge Luis Villacorta Santamato'}),0.013920071845532105,1.0,71.83870967741936
+frozenset({'Director: Takao Daimon'}),frozenset({'Actor: Michiyo Sasaki'}),0.004190989372848376,1.0,238.60714285714283
+frozenset({'Director: Michael Fowlkes'}),frozenset({'Actor: Michael Fowlkes'}),0.00449034575662326,1.0,222.7
+frozenset({'Director: Ashley Hays Wright'}),frozenset({'Actor: David Owen Wright'}),0.004640023948510702,1.0,208.78124999999997
+frozenset({'Director: Gabriel Parr'}),frozenset({'Actor: Gabriel Parr'}),0.003891632989073492,1.0,256.96153846153845
+frozenset({'Director: Latavious Flournoy'}),frozenset({'Actor: Latavious Flournoy'}),0.003143242029636282,1.0,318.14285714285717
+frozenset({'Director: James Balsamo'}),frozenset({'Actor: James Balsamo'}),0.003891632989073492,1.0,230.37931034482756
+frozenset({'Director: Mariano Alvarez'}),frozenset({'Actor: Vianey Huizar'}),0.003442598413411166,1.0,175.8157894736842
+frozenset({'Director: John Gabito Angel'}),frozenset({'Actor: Leo Bucio'}),0.00449034575662326,0.9375,184.21875

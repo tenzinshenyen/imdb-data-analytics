@@ -1,0 +1,37 @@
+{
+  "query": "Query 3",
+  "execution_time_seconds": 2.1109,
+  "documents_returned": 6,
+  "results": [
+    {
+      "talkShowCount": 81,
+      "producer_id": 8230849,
+      "name": "Ryan Gill"
+    },
+    {
+      "talkShowCount": 14,
+      "producer_id": 1733057,
+      "name": "Stephen Gilliam"
+    },
+    {
+      "talkShowCount": 14,
+      "producer_id": 4789224,
+      "name": "Corinne Gilliard"
+    },
+    {
+      "talkShowCount": 13,
+      "producer_id": 6426532,
+      "name": "Shane Gill"
+    },
+    {
+      "talkShowCount": 1,
+      "producer_id": 8822586,
+      "name": "Sam Orgill"
+    },
+    {
+      "talkShowCount": 1,
+      "producer_id": 10305541,
+      "name": "Gilles B\u00c3\u00a9rard"
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+antecedents,consequents,support,confidence,lift
+frozenset({'Director: Jason Young'}),frozenset({'Genre: Documentary'}),0.007171345298358644,0.9894179894179894,5.468432278945208
+frozenset({'Director: Nick Randall'}),frozenset({'Genre: Documentary'}),0.0051388249731553915,0.9781021897810218,5.405890780146232

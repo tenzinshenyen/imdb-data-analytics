@@ -1,0 +1,11 @@
+antecedents,consequents,support,confidence,lift
+frozenset({'Luis Huizar'}),frozenset({'Vianey Huizar'}),0.006050420168067227,1.0,156.57894736842107
+frozenset({'Vianey Huizar'}),frozenset({'Luis Huizar'}),0.006050420168067227,0.9473684210526316,156.57894736842107
+frozenset({'Luis Leonardo Bucio'}),frozenset({'Leticia Leon Arrieta'}),0.005210084033613446,0.9393939393939394,169.37557392102846
+frozenset({'Leticia Leon Arrieta'}),frozenset({'Luis Leonardo Bucio'}),0.005210084033613446,0.9393939393939394,169.37557392102846
+frozenset({'Luis Leonardo Bucio'}),frozenset({'Leo Bucio'}),0.005210084033613446,0.9393939393939394,164.3939393939394
+frozenset({'Leticia Leon Arrieta'}),frozenset({'Leo Bucio'}),0.005210084033613446,0.9393939393939394,164.3939393939394
+frozenset({'Leo Bucio'}),frozenset({'Leticia Leon Arrieta'}),0.005210084033613446,0.911764705882353,164.3939393939394
+frozenset({'Leo Bucio'}),frozenset({'Luis Leonardo Bucio'}),0.005210084033613446,0.911764705882353,164.3939393939394
+frozenset({'Sarah Taylor'}),frozenset({'Kelsey Painter'}),0.0067226890756302525,0.8,65.20547945205479
+frozenset({'Claudette Young'}),frozenset({'Jason Young'}),0.0067226890756302525,0.7272727272727273,63.63636363636364
